@@ -1,1 +1,2 @@
-![](https://www.figma.com/file/AlujcygTul8hx2QaFhF8Y2/Registration)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Olya_branch/UML-schema%20database.png)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Olya_branch/use_case.jpg)
