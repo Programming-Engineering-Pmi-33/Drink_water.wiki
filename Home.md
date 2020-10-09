@@ -1,11 +1,11 @@
 # Welcome to the Drink_water wiki!
 # Functional Requirements
- Product Perspective 
-The application offers such features: 
+#  Product Perspective 
+## The application offers such features:
 ● Database of users and consumed water information.
 ● Calculate how much water the user should drink taking into account the age, gender, climate, activity during the day and height.
-● Statistics of consumed water during one day, one week, one month, one year and also from a certain date. Users can track their progress using diagrams. reminds about the need to drink water 
-Product features 
+● Statistics of consumed water during one day, one week, one month, one year and also from a certain date. Users can track their progress using diagrams, reminds about the need to drink water 
+## Product features 
 ● To use this application user must be registered. To register user have to enter a username, email and password(twice). Username and email must be unique, a password must contain at least 8 characters(1uppercase,1lowercase, 1digit, 1sign)
 ○ In case of entering a not unique username or email or too simple password user will be notified about it and will be asked to try to enter unique username/email or more complicated password.
 ○ In case of entering a not unique username or email, the user will be notified about it and will be asked to try to enter a unique username/email.
