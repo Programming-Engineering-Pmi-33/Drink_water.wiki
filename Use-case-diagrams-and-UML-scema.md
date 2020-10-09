@@ -1,0 +1,1 @@
+![](https://www.figma.com/file/AlujcygTul8hx2QaFhF8Y2/Registration)
