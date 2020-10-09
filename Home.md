@@ -81,8 +81,8 @@ Given: The user is signed in
 When: User want to change the notification frequency
 Then: Notifications are sending with a given frequency
 
-Scenario10: Change the fluid 
-Given: The user is signed in, main pave with drunk water are loaded
-When: The user presses the fluid icon 
-Then: The fluid icon is changed and the user can add this fluid to “consumed per day”
+Scenario10: Change the fluid
+**Given**: The user is signed in, main pave with drunk water are loaded
+**When**: The user presses the fluid icon
+**Then**: The fluid icon is changed and the user can add this fluid to “consumed per day”
 
