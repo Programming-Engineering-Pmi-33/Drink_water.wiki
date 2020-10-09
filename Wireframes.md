@@ -1,0 +1,5 @@
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Nastya_branch/LogIn.png)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Nastya_branch/Main.png)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Nastya_branch/Profile%26Statistics.png)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Nastya_branch/Setting.png)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Nastya_branch/SignUp.png)
