@@ -1,2 +1,4 @@
-![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Olya_branch/Database_schema.png)
-![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Olya_branch/use_case.jpg)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Source/Documentary/ERDiagram.png)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Source/Documentary/UMLdiagram.jpg)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Source/Documentary/User.jpg)
+![](https://github.com/Programming-Engineering-Pmi-33/Drink_water/blob/Source/Documentary/Admin.jpg)
